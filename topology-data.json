@@ -1,0 +1,538 @@
+{
+  "name": "avd-leaf-spine-topology",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "fixed",
+        "bridge": "br-38a1f5d02768",
+        "ipv4-subnet": "172.100.100.0/24",
+        "ipv4-gw": "172.100.100.1",
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEFO+vRZ4WQgtUVJpspgVFt9kaZcYbDwjviLn/8IwLqr"],
+  "nodes": {
+    "AGG1": {
+      "index": "0",
+      "shortname": "AGG1",
+      "longname": "clab-avd-leaf-spine-topology-AGG1",
+      "fqdn": "AGG1.avd-leaf-spine-topology.io",
+      "group": "",
+      "labdir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/AGG1",
+      "kind": "ceos",
+      "image": "ceos:4.34.2F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.31",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:11:b8:cd",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-38a1f5d02768",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/AGG1",
+        "clab-node-longname": "clab-avd-leaf-spine-topology-AGG1",
+        "clab-node-name": "AGG1",
+        "clab-node-type": "",
+        "clab-owner": "arinze",
+        "clab-topo-file": "/home/arinze/demo/ceos-101/topology.yaml",
+        "containerlab": "avd-leaf-spine-topology"
+      },
+      "port-bindings": [
+      ]
+    },
+    "AGG2": {
+      "index": "1",
+      "shortname": "AGG2",
+      "longname": "clab-avd-leaf-spine-topology-AGG2",
+      "fqdn": "AGG2.avd-leaf-spine-topology.io",
+      "group": "",
+      "labdir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/AGG2",
+      "kind": "ceos",
+      "image": "ceos:4.34.2F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.32",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:9e:3b:7b",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-38a1f5d02768",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/AGG2",
+        "clab-node-longname": "clab-avd-leaf-spine-topology-AGG2",
+        "clab-node-name": "AGG2",
+        "clab-node-type": "",
+        "clab-owner": "arinze",
+        "clab-topo-file": "/home/arinze/demo/ceos-101/topology.yaml",
+        "containerlab": "avd-leaf-spine-topology"
+      },
+      "port-bindings": [
+      ]
+    },
+    "LEAF1": {
+      "index": "2",
+      "shortname": "LEAF1",
+      "longname": "clab-avd-leaf-spine-topology-LEAF1",
+      "fqdn": "LEAF1.avd-leaf-spine-topology.io",
+      "group": "",
+      "labdir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/LEAF1",
+      "kind": "ceos",
+      "image": "ceos:4.34.2F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.21",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:f0:0b:98",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-38a1f5d02768",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/LEAF1",
+        "clab-node-longname": "clab-avd-leaf-spine-topology-LEAF1",
+        "clab-node-name": "LEAF1",
+        "clab-node-type": "",
+        "clab-owner": "arinze",
+        "clab-topo-file": "/home/arinze/demo/ceos-101/topology.yaml",
+        "containerlab": "avd-leaf-spine-topology"
+      },
+      "port-bindings": [
+      ]
+    },
+    "LEAF2": {
+      "index": "3",
+      "shortname": "LEAF2",
+      "longname": "clab-avd-leaf-spine-topology-LEAF2",
+      "fqdn": "LEAF2.avd-leaf-spine-topology.io",
+      "group": "",
+      "labdir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/LEAF2",
+      "kind": "ceos",
+      "image": "ceos:4.34.2F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.22",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:ac:20:26",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-38a1f5d02768",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/LEAF2",
+        "clab-node-longname": "clab-avd-leaf-spine-topology-LEAF2",
+        "clab-node-name": "LEAF2",
+        "clab-node-type": "",
+        "clab-owner": "arinze",
+        "clab-topo-file": "/home/arinze/demo/ceos-101/topology.yaml",
+        "containerlab": "avd-leaf-spine-topology"
+      },
+      "port-bindings": [
+      ]
+    },
+    "LEAF3": {
+      "index": "4",
+      "shortname": "LEAF3",
+      "longname": "clab-avd-leaf-spine-topology-LEAF3",
+      "fqdn": "LEAF3.avd-leaf-spine-topology.io",
+      "group": "",
+      "labdir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/LEAF3",
+      "kind": "ceos",
+      "image": "ceos:4.34.2F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.23",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:46:b2:35",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-38a1f5d02768",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/LEAF3",
+        "clab-node-longname": "clab-avd-leaf-spine-topology-LEAF3",
+        "clab-node-name": "LEAF3",
+        "clab-node-type": "",
+        "clab-owner": "arinze",
+        "clab-topo-file": "/home/arinze/demo/ceos-101/topology.yaml",
+        "containerlab": "avd-leaf-spine-topology"
+      },
+      "port-bindings": [
+      ]
+    },
+    "LEAF4": {
+      "index": "5",
+      "shortname": "LEAF4",
+      "longname": "clab-avd-leaf-spine-topology-LEAF4",
+      "fqdn": "LEAF4.avd-leaf-spine-topology.io",
+      "group": "",
+      "labdir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/LEAF4",
+      "kind": "ceos",
+      "image": "ceos:4.34.2F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.24",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:0c:8d:de",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-38a1f5d02768",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/LEAF4",
+        "clab-node-longname": "clab-avd-leaf-spine-topology-LEAF4",
+        "clab-node-name": "LEAF4",
+        "clab-node-type": "",
+        "clab-owner": "arinze",
+        "clab-topo-file": "/home/arinze/demo/ceos-101/topology.yaml",
+        "containerlab": "avd-leaf-spine-topology"
+      },
+      "port-bindings": [
+      ]
+    },
+    "MONITOR1": {
+      "index": "6",
+      "shortname": "MONITOR1",
+      "longname": "clab-avd-leaf-spine-topology-MONITOR1",
+      "fqdn": "MONITOR1.avd-leaf-spine-topology.io",
+      "group": "",
+      "labdir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/MONITOR1",
+      "kind": "ceos",
+      "image": "ceos:4.34.2F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.40",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:e6:62:5f",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-38a1f5d02768",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/MONITOR1",
+        "clab-node-longname": "clab-avd-leaf-spine-topology-MONITOR1",
+        "clab-node-name": "MONITOR1",
+        "clab-node-type": "",
+        "clab-owner": "arinze",
+        "clab-topo-file": "/home/arinze/demo/ceos-101/topology.yaml",
+        "containerlab": "avd-leaf-spine-topology"
+      },
+      "port-bindings": [
+      ]
+    },
+    "SPINE1": {
+      "index": "7",
+      "shortname": "SPINE1",
+      "longname": "clab-avd-leaf-spine-topology-SPINE1",
+      "fqdn": "SPINE1.avd-leaf-spine-topology.io",
+      "group": "",
+      "labdir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/SPINE1",
+      "kind": "ceos",
+      "image": "ceos:4.34.2F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.11",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:c2:53:51",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-38a1f5d02768",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/SPINE1",
+        "clab-node-longname": "clab-avd-leaf-spine-topology-SPINE1",
+        "clab-node-name": "SPINE1",
+        "clab-node-type": "",
+        "clab-owner": "arinze",
+        "clab-topo-file": "/home/arinze/demo/ceos-101/topology.yaml",
+        "containerlab": "avd-leaf-spine-topology"
+      },
+      "port-bindings": [
+      ]
+    },
+    "SPINE2": {
+      "index": "8",
+      "shortname": "SPINE2",
+      "longname": "clab-avd-leaf-spine-topology-SPINE2",
+      "fqdn": "SPINE2.avd-leaf-spine-topology.io",
+      "group": "",
+      "labdir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/SPINE2",
+      "kind": "ceos",
+      "image": "ceos:4.34.2F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.100.100.12",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:48:f4:42",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-38a1f5d02768",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/arinze/demo/ceos-101/clab-avd-leaf-spine-topology/SPINE2",
+        "clab-node-longname": "clab-avd-leaf-spine-topology-SPINE2",
+        "clab-node-name": "SPINE2",
+        "clab-node-type": "",
+        "clab-owner": "arinze",
+        "clab-topo-file": "/home/arinze/demo/ceos-101/topology.yaml",
+        "containerlab": "avd-leaf-spine-topology"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "a": {
+        "node": "LEAF1",
+        "interface": "eth49",
+        "mac": "aa:c1:ab:4a:e9:79",
+        "peer": "z"
+      },
+      "z": {
+        "node": "SPINE1",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:b2:0c:11",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "LEAF2",
+        "interface": "eth49",
+        "mac": "aa:c1:ab:54:e8:41",
+        "peer": "z"
+      },
+      "z": {
+        "node": "SPINE1",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:16:32:73",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "LEAF3",
+        "interface": "eth49",
+        "mac": "aa:c1:ab:2c:24:cb",
+        "peer": "z"
+      },
+      "z": {
+        "node": "SPINE1",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:24:92:31",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "LEAF4",
+        "interface": "eth49",
+        "mac": "aa:c1:ab:5d:8e:a5",
+        "peer": "z"
+      },
+      "z": {
+        "node": "SPINE1",
+        "interface": "eth4",
+        "mac": "aa:c1:ab:1d:2e:f1",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "LEAF1",
+        "interface": "eth55",
+        "mac": "aa:c1:ab:f6:db:7a",
+        "peer": "z"
+      },
+      "z": {
+        "node": "SPINE2",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:bd:ec:97",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "LEAF2",
+        "interface": "eth55",
+        "mac": "aa:c1:ab:cf:40:0c",
+        "peer": "z"
+      },
+      "z": {
+        "node": "SPINE2",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:e6:8f:90",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "LEAF3",
+        "interface": "eth55",
+        "mac": "aa:c1:ab:08:eb:49",
+        "peer": "z"
+      },
+      "z": {
+        "node": "SPINE2",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:0e:5a:c7",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "LEAF4",
+        "interface": "eth55",
+        "mac": "aa:c1:ab:d7:a1:73",
+        "peer": "z"
+      },
+      "z": {
+        "node": "SPINE2",
+        "interface": "eth4",
+        "mac": "aa:c1:ab:97:ca:92",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "LEAF1",
+        "interface": "eth53",
+        "mac": "aa:c1:ab:51:cc:94",
+        "peer": "z"
+      },
+      "z": {
+        "node": "LEAF2",
+        "interface": "eth54",
+        "mac": "aa:c1:ab:ff:6a:2c",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "LEAF3",
+        "interface": "eth53",
+        "mac": "aa:c1:ab:fb:5d:73",
+        "peer": "z"
+      },
+      "z": {
+        "node": "LEAF4",
+        "interface": "eth54",
+        "mac": "aa:c1:ab:11:c8:be",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "SPINE1",
+        "interface": "eth32",
+        "mac": "aa:c1:ab:e5:47:a4",
+        "peer": "z"
+      },
+      "z": {
+        "node": "SPINE2",
+        "interface": "eth42",
+        "mac": "aa:c1:ab:f8:55:1d",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "AGG1",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:d6:f9:9f",
+        "peer": "z"
+      },
+      "z": {
+        "node": "LEAF1",
+        "interface": "eth60",
+        "mac": "aa:c1:ab:0e:51:52",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "AGG1",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:d5:e2:b7",
+        "peer": "z"
+      },
+      "z": {
+        "node": "LEAF2",
+        "interface": "eth60",
+        "mac": "aa:c1:ab:e5:60:d9",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "AGG2",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:96:39:12",
+        "peer": "z"
+      },
+      "z": {
+        "node": "LEAF3",
+        "interface": "eth60",
+        "mac": "aa:c1:ab:ea:6b:8e",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "AGG2",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:05:8c:a8",
+        "peer": "z"
+      },
+      "z": {
+        "node": "LEAF4",
+        "interface": "eth60",
+        "mac": "aa:c1:ab:f1:01:0d",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "MONITOR1",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:bc:9c:a8",
+        "peer": "z"
+      },
+      "z": {
+        "node": "SPINE1",
+        "interface": "eth30",
+        "mac": "aa:c1:ab:c9:23:84",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "MONITOR1",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:ce:8f:b7",
+        "peer": "z"
+      },
+      "z": {
+        "node": "SPINE2",
+        "interface": "eth30",
+        "mac": "aa:c1:ab:88:c9:50",
+        "peer": "a"
+      }
+    }
+  ]
+}

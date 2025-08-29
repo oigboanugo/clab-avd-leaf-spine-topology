@@ -1,0 +1,31 @@
+all:
+  vars:
+    # The generated inventory is assumed to be used from the clab host.
+    # Hence no http proxy should be used. Therefore we make sure the http
+    # module does not attempt using any global http proxy.
+    ansible_httpapi_use_proxy: false
+  children:
+    ceos:
+      vars:
+        # ansible_connection: set ansible_connection variable if required
+        ansible_user: admin
+        ansible_password: admin
+      hosts:
+        clab-avd-leaf-spine-topology-AGG1:
+          ansible_host: 172.100.100.31
+        clab-avd-leaf-spine-topology-AGG2:
+          ansible_host: 172.100.100.32
+        clab-avd-leaf-spine-topology-LEAF1:
+          ansible_host: 172.100.100.21
+        clab-avd-leaf-spine-topology-LEAF2:
+          ansible_host: 172.100.100.22
+        clab-avd-leaf-spine-topology-LEAF3:
+          ansible_host: 172.100.100.23
+        clab-avd-leaf-spine-topology-LEAF4:
+          ansible_host: 172.100.100.24
+        clab-avd-leaf-spine-topology-MONITOR1:
+          ansible_host: 172.100.100.40
+        clab-avd-leaf-spine-topology-SPINE1:
+          ansible_host: 172.100.100.11
+        clab-avd-leaf-spine-topology-SPINE2:
+          ansible_host: 172.100.100.12

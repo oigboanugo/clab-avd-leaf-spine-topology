@@ -1,0 +1,46 @@
+---
+AGG1:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.31
+AGG2:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.32
+LEAF1:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.21
+LEAF2:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.22
+LEAF3:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.23
+LEAF4:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.24
+MONITOR1:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.40
+SPINE1:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.11
+SPINE2:
+    username: admin
+    password: admin
+    platform: ceos
+    hostname: 172.100.100.12
